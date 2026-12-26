@@ -1,0 +1,107 @@
+[
+  {
+    "name": "a0-b1-g0",
+    "branch_accuracy": 1.0,
+    "renderer_angle": {
+      "mae": 2.1682438100767287,
+      "r2": 0.9794859372981864
+    },
+    "renderer_angle_with_true_branch": {
+      "mae": 1.4520321148432385,
+      "r2": 0.9910213259264148
+    },
+    "branch_only_reference_mae": 22.32207489013672,
+    "median_sweep_slope_by_branch": [
+      0.9800618312978269,
+      0.9936609773899228
+    ],
+    "usable_sweep_outputs_by_branch": [
+      240,
+      240
+    ]
+  },
+  {
+    "name": "a0-b1-g10",
+    "branch_accuracy": 1.0,
+    "renderer_angle": {
+      "mae": 4.2362826002754925,
+      "r2": 0.9470084763717646
+    },
+    "renderer_angle_with_true_branch": {
+      "mae": 3.436887835143636,
+      "r2": 0.9632824823131996
+    },
+    "branch_only_reference_mae": 22.32207489013672,
+    "median_sweep_slope_by_branch": [
+      0.8910094932674473,
+      0.9862241156529535
+    ],
+    "usable_sweep_outputs_by_branch": [
+      240,
+      240
+    ]
+  },
+  {
+    "name": "a0-b11-g0",
+    "branch_accuracy": 1.0,
+    "renderer_angle": {
+      "mae": 4.757774449476277,
+      "r2": 0.9358997615895727
+    },
+    "renderer_angle_with_true_branch": {
+      "mae": 3.7225890339095855,
+      "r2": 0.958746823503249
+    },
+    "branch_only_reference_mae": 22.32207489013672,
+    "median_sweep_slope_by_branch": [
+      0.842018510307311,
+      0.9868806658816399
+    ],
+    "usable_sweep_outputs_by_branch": [
+      240,
+      240
+    ]
+  },
+  {
+    "name": "a0-b11-g10",
+    "branch_accuracy": 1.0,
+    "renderer_angle": {
+      "mae": 22.447042470592862,
+      "r2": -0.025134713531893782
+    },
+    "renderer_angle_with_true_branch": {
+      "mae": 22.42826456285669,
+      "r2": -0.015559602650167648
+    },
+    "branch_only_reference_mae": 22.32207489013672,
+    "median_sweep_slope_by_branch": [
+      -0.0061975761592215645,
+      0.012900831202229027
+    ],
+    "usable_sweep_outputs_by_branch": [
+      240,
+      240
+    ]
+  },
+  {
+    "name": "a10-b11-g10",
+    "branch_accuracy": 1.0,
+    "renderer_angle": {
+      "mae": 7.6342852456006245,
+      "r2": 0.8284461225895106
+    },
+    "renderer_angle_with_true_branch": {
+      "mae": 7.0351122904920835,
+      "r2": 0.8433701288280974
+    },
+    "branch_only_reference_mae": 22.32207489013672,
+    "median_sweep_slope_by_branch": [
+      0.7434811162282156,
+      0.9494718912147789
+    ],
+    "usable_sweep_outputs_by_branch": [
+      240,
+      240
+    ]
+  }
+]
